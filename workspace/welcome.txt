@@ -1,0 +1,2 @@
+Hello from your AI File Assistant workspace!
+This is a sample file you can list and inspect with your MCP server.
